@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="hr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BALOG d.o.o. | Cestovni prijevoz tereta i hladnjače Našice</title>
+    <meta name="keywords" content="Balog d.o.o. Našice, Balog transport Našice, Balog transport Hrvatska, Balog prijevoz Našice">
+    <meta name="description" content="BALOG d.o.o. za cestovni prijevoz. Posjedujemo vozni park s više od 50 transportnih vozila za prijevoz robe s temperaturnim režimom.">
+    <link rel="icon" href="assets/images/Favicon1.png" type="image/x-icon">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#d61212',
+                            darkred: '#ad0505',
+                            light: '#f93626'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.90);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(13, 17, 23, 0.88) 0%, rgba(173, 5, 5, 0.85) 100%);
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-red-600 selection:text-white">
+
+    <!-- TOP BAR -->
+    <div class="bg-slate-900 text-slate-300 text-xs py-2.5 px-4 hidden sm:block border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span class="flex items-center space-x-2">
+                    <i class="fa fa-location-dot text-red-500"></i>
+                    <span>Lovre Matačića 18, 31500 Našice</span>
+                </span>
+                <span class="flex items-center space-x-2">
+                    <i class="fa fa-clock text-red-500"></i>
+                    <span>Nadzor vozila 24/7 Cloud</span>
+                </span>
+            </div>
+            <div class="flex items-center space-x-6">
+                <a href="tel:+38531617204" class="hover:text-white transition flex items-center space-x-2">
+                    <i class="fa fa-phone text-red-500"></i>
+                    <span class="font-semibold">+385 (0) 31 617-204</span>
+                </a>
+                <a href="mailto:info@balog-transport.hr" class="hover:text-white transition flex items-center space-x-2">
+                    <i class="fa fa-envelope text-red-500"></i>
+                    <span>info@balog-transport.hr</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- STICKY GLASS NAVBAR -->
+    <header class="glass-nav sticky top-0 z-50 border-b border-slate-200/60 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <a href="#pocetna" class="flex items-center group">
+                        <img src="assets/images/Balog-logo-350-px.png" alt="BALOG d.o.o." class="h-11 sm:h-12 object-contain transform group-hover:scale-105 transition duration-300">
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center space-x-1 text-sm font-semibold text-slate-700">
+                    <a href="#pocetna" class="px-4 py-2.5 rounded-xl text-red-600 bg-red-50 font-bold transition">Početna</a>
+                    <div class="relative group">
+                        <a href="#o-nama" class="px-4 py-2.5 rounded-xl hover:text-red-600 hover:bg-slate-100 transition flex items-center space-x-1.5">
+                            <span>O nama</span>
+                            <i class="fa fa-angle-down text-xs transition-transform group-hover:rotate-180"></i>
+                        </a>
+                        <div class="absolute left-0 mt-2 w-52 bg-white border border-slate-100 rounded-2xl shadow-2xl hidden group-hover:block py-3 px-1 animate-fadeIn">
+                            <a href="#o-nama" class="block px-4 py-2 rounded-xl hover:bg-red-50 hover:text-red-600 text-xs font-semibold transition">Tvrtka</a>
+                            <a href="#informacije" class="block px-4 py-2 rounded-xl hover:bg-red-50 hover:text-red-600 text-xs font-semibold transition">Informacije</a>
+                            <a href="#certifikati" class="block px-4 py-2 rounded-xl hover:bg-red-50 hover:text-red-600 text-xs font-semibold transition">Licenca i Certifikati</a>
+                        </div>
+                    </div>
+                    <a href="#vozni-park" class="px-4 py-2.5 rounded-xl hover:text-red-600 hover:bg-slate-100 transition">Vozni park</a>
+                    <a href="#galerija" class="px-4 py-2.5 rounded-xl hover:text-red-600 hover:bg-slate-100 transition">Galerija</a>
+                    <a href="#relacije" class="px-4 py-2.5 rounded-xl hover:text-red-600 hover:bg-slate-100 transition">Relacije</a>
+                    <a href="#zaposljavanje" class="px-4 py-2.5 rounded-xl hover:text-red-600 hover:bg-slate-100 transition">Zapošljavanje</a>
+                    <a href="#kontakt" class="px-4 py-2.5 rounded-xl hover:text-red-600 hover:bg-slate-100 transition">Kontakt</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden lg:flex items-center">
+                    <a href="#kontakt" class="bg-red-600 hover:bg-red-700 text-white font-bold px-6 py-3 rounded-xl shadow-lg shadow-red-600/25 transform hover:scale-105 transition duration-300 text-sm flex items-center space-x-2">
+                        <i class="fa fa-paper-plane"></i>
+                        <span>Zatražite Ponudu</span>
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="lg:hidden">
+                    <button id="menu-toggle" class="text-slate-700 focus:outline-none p-2.5 rounded-xl hover:bg-slate-100 transition">
+                        <i class="fa fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-6 pt-4 pb-6 space-y-2 shadow-2xl">
+            <a href="#pocetna" class="block py-3 px-4 text-red-600 font-bold bg-red-50 rounded-xl">Početna</a>
+            <a href="#o-nama" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 rounded-xl font-medium">O nama / Tvrtka</a>
+            <a href="#informacije" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 rounded-xl font-medium">Informacije o firmi</a>
+            <a href="#certifikati" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 rounded-xl font-medium">Licenca i Certifikati</a>
+            <a href="#vozni-park" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 rounded-xl font-medium">Vozni park</a>
+            <a href="#galerija" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 rounded-xl font-medium">Galerija</a>
+            <a href="#relacije" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 rounded-xl font-medium">Relacije</a>
+            <a href="#zaposljavanje" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 rounded-xl font-medium">Zapošljavanje</a>
+            <a href="#kontakt" class="block py-3 px-4 text-slate-700 hover:bg-slate-50 rounded-xl font-medium">Kontakt</a>
+            <div class="pt-2">
+                <a href="#kontakt" class="w-full text-center block bg-red-600 text-white font-bold py-3.5 rounded-xl shadow-lg">Zatražite Ponudu</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO BANNER (Fixed with background image, blur & crisp contrast) -->
+    <section id="pocetna" class="relative text-white py-28 sm:py-36 px-4 text-center overflow-hidden">
+        <!-- Background Truck Image & Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="assets/images/011.-Balog_doo_Nasice.png" alt="Balog Transport Kamion" class="w-full h-full object-cover object-center filter blur-[2px] scale-105 transform">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto space-y-8 animate-float">
+            <span class="inline-flex items-center space-x-2 bg-black/40 backdrop-blur-md px-5 py-2 rounded-full text-xs font-bold tracking-wider uppercase border border-white/20 shadow-xl text-red-300">
+                <i class="fa fa-snowflake text-red-400"></i>
+                <span>Specijalizirani transport hlađenom robom</span>
+            </span>
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight text-white drop-shadow-md">BALOG d.o.o. za cestovni prijevoz</h1>
+            <p class="text-lg sm:text-2xl font-medium text-gray-100 max-w-2xl mx-auto leading-relaxed drop-shadow">
+                Posjedujemo vozni park s više od 50 transportnih vozila za prijevoz robe s temperaturnim režimom.
+            </p>
+            <div class="flex flex-wrap justify-center gap-5 pt-4">
+                <a href="#vozni-park" class="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-2xl shadow-2xl transform hover:scale-105 transition duration-300">
+                    Pogledajte vozni park
+                </a>
+                <a href="#kontakt" class="bg-black/40 backdrop-blur-md hover:bg-black/60 border border-white/20 text-white font-bold px-8 py-4 rounded-2xl transition transform hover:scale-105 duration-300">
+                    Kontaktirajte nas
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- HIGHLIGHTS CARDS -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="reveal group bg-white p-8 rounded-3xl border border-slate-200/80 text-center space-y-5 shadow-sm hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2">
+                <div class="overflow-hidden rounded-2xl shadow-md">
+                    <img src="assets/images/02._Balog_doo_Nasice.png" alt="Relacije" class="w-full h-52 object-cover transform group-hover:scale-110 transition duration-700">
+                </div>
+                <h3 class="font-extrabold text-2xl text-slate-900">Relacije</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">Naša vozila su svakodnevno po cijeloj Hrvatskoj i Europi, te su postala poznata na tržištu transporta robe hladnjačama.</p>
+            </div>
+            <div class="reveal group bg-white p-8 rounded-3xl border border-slate-200/80 text-center space-y-5 shadow-sm hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2">
+                <div class="overflow-hidden rounded-2xl shadow-md">
+                    <img src="assets/images/03._Balog_doo_Nasice.png" alt="Iskustvo" class="w-full h-52 object-cover transform group-hover:scale-110 transition duration-700">
+                </div>
+                <h3 class="font-extrabold text-2xl text-slate-900">Iskustvo</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">Dugogodišnje iskustvo, odlična poslovna organizacija i predanost radu ključ su našeg uspjeha.</p>
+            </div>
+            <div class="reveal group bg-white p-8 rounded-3xl border border-slate-200/80 text-center space-y-5 shadow-sm hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2">
+                <div class="overflow-hidden rounded-2xl shadow-md">
+                    <img src="assets/images/05._Balog_doo_Nasice.png" alt="Cloud nadzor" class="w-full h-52 object-cover transform group-hover:scale-110 transition duration-700">
+                </div>
+                <h3 class="font-extrabold text-2xl text-slate-900">Nadzor vozila Cloud</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">Naša vozila se prate 24h na dan uz pomoć modernog nadzora vozila – Cloud.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTNERI SCROLLER -->
+    <section class="py-10 bg-white border-y border-slate-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-center text-xs font-bold uppercase tracking-widest text-slate-400 mb-8">Ponosni partneri i klijenti</p>
+            <div class="flex items-center justify-around flex-wrap gap-8 opacity-90">
+                <a href="http://www.karolina.hr/o-karolini" target="_blank" class="transform hover:scale-115 transition duration-300 grayscale hover:grayscale-0"><img src="assets/images/00._Karolina.png" alt="Karolina" class="h-10 object-contain"></a>
+                <a href="https://www.violeta.com/" target="_blank" class="transform hover:scale-115 transition duration-300 grayscale hover:grayscale-0"><img src="assets/images/01._Violeta.png" alt="Violeta" class="h-10 object-contain"></a>
+                <a href="https://www.spar.hr/hr_HR.html" target="_blank" class="transform hover:scale-115 transition duration-300 grayscale hover:grayscale-0"><img src="assets/images/02._Spar.png" alt="Spar" class="h-10 object-contain"></a>
+                <a href="http://www.kras.hr/" target="_blank" class="transform hover:scale-115 transition duration-300 grayscale hover:grayscale-0"><img src="assets/images/03._Kras.png" alt="Kraš" class="h-10 object-contain"></a>
+                <a href="http://www.zmhhorvat.hr/" target="_blank" class="transform hover:scale-115 transition duration-300 grayscale hover:grayscale-0"><img src="assets/images/04._ZMH_Horvat.png" alt="ZMH Horvat" class="h-10 object-contain"></a>
+                <a href="http://www.zdenka.hr/hr" target="_blank" class="transform hover:scale-115 transition duration-300 grayscale hover:grayscale-0"><img src="assets/images/05._Zdenka.png" alt="Zdenka" class="h-10 object-contain"></a>
+                <a href="http://www.kaufland.hr/Home/index.jsp" target="_blank" class="transform hover:scale-115 transition duration-300 grayscale hover:grayscale-0"><img src="assets/images/06._Kaufland.png" alt="Kaufland" class="h-10 object-contain"></a>
+                <a href="http://www.lidl.hr/hr/index.htm" target="_blank" class="transform hover:scale-115 transition duration-300 grayscale hover:grayscale-0"><img src="assets/images/07._Lidl.png" alt="Lidl" class="h-10 object-contain"></a>
+                <a href="http://www.meggle.hr/" target="_blank" class="transform hover:scale-115 transition duration-300 grayscale hover:grayscale-0"><img src="assets/images/08._Meggle.png" alt="Meggle" class="h-10 object-contain"></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- O NAMA / TVRTKA -->
+    <section id="o-nama" class="reveal py-24 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 space-y-8">
+            <div class="inline-block bg-red-600 text-white py-2.5 px-7 rounded-2xl text-xl font-bold shadow-lg shadow-red-600/20">O Nama</div>
+            <div class="space-y-6 text-justify text-slate-700 leading-relaxed text-base sm:text-lg bg-white p-8 sm:p-12 rounded-3xl border border-slate-200/80 shadow-sm">
+                <p>Tvrtka Autoprijevoznik Ivan Balog nastala je 1992. godine u Našicama. Vlasnik Ivan Balog od obiteljske tvrtke stvorio je modernu i uspješnu prijevozničku tvrtku koja je 2007. godine promijenila ime u Balog d.o.o.</p>
+                <p>Danas naša tvrtka broji 50 zaposlenih i ima vozni park s više od 50 transportnih vozila za prijevoz robe s temperaturnim režimom. Visoki stupanj poslovnosti, iskustvo i organiziranost odlika su naših zaposlenika, koji dugi niz godina uspješno odgovaraju na sve zahtjeve naših klijenata.</p>
+                <p>Naša vozila su svakodnevno po cijeloj Hrvatskoj i Europi te su postala poznata na tržištu transporta robe hladnjačama.</p>
+                <p>Dugogodišnje iskustvo, odlična poslovna organizacija i predanost radu ključ su našeg uspjeha.</p>
+                
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 mt-8 shadow-inner">
+                    <h4 class="font-extrabold text-lg mb-4 text-slate-900 flex items-center"><i class="fa fa-timeline text-red-600 mr-3"></i> Timeline razvoja:</h4>
+                    <ul class="space-y-3 text-sm sm:text-base">
+                        <li class="flex items-center space-x-3"><span class="w-3.5 h-3.5 bg-red-600 rounded-full shadow"></span><span><strong>1992.</strong> Osnovana tvrtka Autoprijevoznik Ivan Balog</span></li>
+                        <li class="flex items-center space-x-3"><span class="w-3.5 h-3.5 bg-red-600 rounded-full shadow"></span><span><strong>2007.</strong> Tvrtka mijenja ime u Balog d.o.o.</span></li>
+                        <li class="flex items-center space-x-3"><span class="w-3.5 h-3.5 bg-red-600 rounded-full shadow"></span><span><strong>2016.</strong> Tvrtka broji 50 zaposlenih i više od 50 transportnih vozila</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFORMACIJE O FIRMI -->
+    <section id="informacije" class="reveal py-24 bg-white border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 space-y-8">
+            <div class="inline-block bg-red-600 text-white py-2.5 px-7 rounded-2xl text-xl font-bold shadow-lg shadow-red-600/20">Informacije o firmi</div>
+            <div class="bg-slate-50 p-8 sm:p-12 rounded-3xl border border-slate-200 shadow-xl text-center space-y-4">
+                <p class="font-extrabold text-2xl text-slate-900">BALOG d.o.o. za cestovni prijevoz</p>
+                <p class="text-sm"><strong>Adresa:</strong> Lovre Matačića 18, 31500 Našice</p>
+                <p class="text-sm"><strong>Telefon:</strong> +385(0)31 617-204</p>
+                <p class="text-sm"><strong>Fax:</strong> +385(0)31 617 285</p>
+                <p class="text-sm"><strong>Email:</strong> info@balog-transport.hr</p>
+                <hr class="my-6 border-slate-200">
+                <p class="text-sm"><strong>PDV identifikacijski broj:</strong> HR19637898751</p>
+                <p class="text-sm"><strong>BANKA:</strong> Erste & Steiermärkische Bank d.d.</p>
+                <p class="text-sm"><strong>Žiro-račun:</strong> 2402006-1100491602</p>
+                <p class="text-sm"><strong>IBAN broj:</strong> HR1124020061100491602</p>
+                <p class="text-sm"><strong>BIC:</strong> ESBCHR22</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LICENCA I CERTIFIKATI -->
+    <section id="certifikati" class="reveal py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 space-y-8">
+            <div class="inline-block bg-red-600 text-white py-2.5 px-7 rounded-2xl text-xl font-bold shadow-lg shadow-red-600/20">Licenca i certifikati</div>
+            <div class="space-y-6 text-slate-700 leading-relaxed text-base">
+                <p class="font-semibold"><strong>Licencija tvrtke Balog d.o.o.</strong> za međunarodni cestovni prijevoz tereta kao javnu uslugu</p>
+                <div class="text-center my-6 overflow-hidden rounded-3xl shadow-xl border border-slate-200 group bg-white p-2">
+                    <img src="assets/images/Certifikati.png" alt="Certifikati" class="w-full h-auto transform group-hover:scale-105 transition duration-700 rounded-2xl cursor-pointer" onclick="openLightbox(this.src)">
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+                    <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition duration-300">
+                        <h4 class="font-extrabold text-slate-900 mb-2 text-lg">SGS ISO 9001:2008</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Potvrda da tvrtka Balog d.o.o. zadovoljava zahtjeve norme za usluge domaćeg i međunarodnog cestovnog prijevoza.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition duration-300">
+                        <h4 class="font-extrabold text-slate-900 mb-2 text-lg">SGS HACCP</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Potvrda da tvrtka Balog d.o.o. zadovoljava zahtjeve norme za Transport prehrambenih proizvoda pod kontroliranim režimom.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition duration-300">
+                        <h4 class="font-extrabold text-slate-900 mb-2 text-lg">ATP CERTIFIKAT</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Za izoliranu, mehanički hlađenu ili grijanu transportnu opremu za međunarodni prijevoz lako pokvarljivih proizvoda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VOZNI PARK -->
+    <section id="vozni-park" class="reveal py-24 bg-white border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 space-y-12">
+            <div class="text-center space-y-3">
+                <div class="inline-block bg-red-600 text-white py-2.5 px-7 rounded-2xl text-xl font-bold shadow-lg shadow-red-600/20">Vozni park</div>
+                <h3 class="text-3xl font-extrabold text-slate-900 pt-4">Vozni park broji više od 50 teretnih vozila.</h3>
+            </div>
+            
+            <div class="bg-slate-50 p-8 sm:p-10 rounded-3xl border border-slate-200 shadow-sm space-y-5 text-center transform hover:-translate-y-1 transition duration-300">
+                <div class="overflow-hidden rounded-2xl shadow-md">
+                    <img src="assets/images/vozni-park---kompozicija.JPG" alt="Kompozicija" class="mx-auto rounded-2xl shadow max-w-full h-auto transform hover:scale-105 transition duration-700 cursor-pointer" onclick="openLightbox(this.src)">
+                </div>
+                <p class="text-base font-bold text-slate-800 pt-2">Tegljači marke Volvo, Scania, Daf, Iveco za vuču poluprikolica.</p>
+            </div>
+
+            <div class="bg-slate-50 p-8 sm:p-10 rounded-3xl border border-slate-200 shadow-sm space-y-5 text-center transform hover:-translate-y-1 transition duration-300">
+                <div class="overflow-hidden rounded-2xl shadow-md">
+                    <img src="assets/images/Solo-kamioni-s-utovarnom-rampom.jpg" alt="Solo kamioni" class="mx-auto rounded-2xl shadow max-w-full h-auto transform hover:scale-105 transition duration-700 cursor-pointer" onclick="openLightbox(this.src)">
+                </div>
+                <p class="text-base font-bold text-slate-800 pt-2">Solo kamioni s utovarnom rampom i mogućnosti utovara do 18 paletnih mjesta.</p>
+            </div>
+
+            <div class="bg-slate-50 p-8 sm:p-12 rounded-3xl border border-slate-200 shadow-sm space-y-8">
+                <h4 class="font-extrabold text-center text-2xl text-slate-900">Opremljenost poluprikolica (hladnjača):</h4>
+                <div class="text-center overflow-hidden rounded-2xl shadow-md">
+                    <img src="assets/images/vozni-park---hladnjaa.JPG" alt="Hladnjača" class="mx-auto rounded-2xl shadow max-w-full h-auto transform hover:scale-105 transition duration-700 cursor-pointer" onclick="openLightbox(this.src)">
+                </div>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-slate-700 pt-2 font-medium">
+                    <li class="flex items-center space-x-3 bg-white p-3.5 rounded-xl border border-slate-100 shadow-xs"><i class="fa fa-check text-red-600"></i><span>Poluprikolice Schmitz – hladnjače 13,6 m</span></li>
+                    <li class="flex items-center space-x-3 bg-white p-3.5 rounded-xl border border-slate-100 shadow-xs"><i class="fa fa-check text-red-600"></i><span>Utovarni prostor 33 do 66 euro paleta</span></li>
+                    <li class="flex items-center space-x-3 bg-white p-3.5 rounded-xl border border-slate-100 shadow-xs"><i class="fa fa-check text-red-600"></i><span>Nosivost do 22,5 t.</span></li>
+                    <li class="flex items-center space-x-3 bg-white p-3.5 rounded-xl border border-slate-100 shadow-xs"><i class="fa fa-check text-red-600"></i><span>Dvorežimski način rada</span></li>
+                    <li class="flex items-center space-x-3 bg-white p-3.5 rounded-xl border border-slate-100 shadow-xs"><i class="fa fa-check text-red-600"></i><span>Režim od -30 °C do +30 °C</span></li>
+                    <li class="flex items-center space-x-3 bg-white p-3.5 rounded-xl border border-slate-100 shadow-xs"><i class="fa fa-check text-red-600"></i><span>Dupli štok</span></li>
+                    <li class="flex items-center space-x-3 bg-white p-3.5 rounded-xl border border-slate-100 shadow-xs"><i class="fa fa-check text-red-600"></i><span>Konstantan način rada / start-stop</span></li>
+                    <li class="flex items-center space-x-3 bg-white p-3.5 rounded-xl border border-slate-100 shadow-xs"><i class="fa fa-check text-red-600"></i><span>Paletar za 36 praznih euro paleta</span></li>
+                    <li class="flex items-center space-x-3 bg-white p-3.5 rounded-xl border border-slate-100 shadow-xs sm:col-span-2"><i class="fa fa-check text-red-600"></i><span>Ispis temperature</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIJA (Interactive Lightbox Zoomable) -->
+    <section id="galerija" class="reveal py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 space-y-12">
+            <div class="text-center">
+                <div class="inline-block bg-red-600 text-white py-2.5 px-7 rounded-2xl text-xl font-bold shadow-lg shadow-red-600/20">Galerija</div>
+                <p class="text-sm text-slate-500 mt-2">Kliknite na bilo koju sliku za uvećani prikaz</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-3.5 rounded-3xl border shadow-sm group overflow-hidden transform hover:-translate-y-2 transition duration-500 cursor-pointer" onclick="openLightbox(this.querySelector('img').src)"><img src="assets/images/gallery/vozni-park-balog-d-o-o-nasice-1736EA079-BBF6-A6AE-3AF3-D51902C2BB9C.jpg" alt="Vozni park" class="w-full h-60 object-cover rounded-2xl transform group-hover:scale-105 transition duration-700"></div>
+                <div class="bg-white p-3.5 rounded-3xl border shadow-sm group overflow-hidden transform hover:-translate-y-2 transition duration-500 cursor-pointer" onclick="openLightbox(this.querySelector('img').src)"><img src="assets/images/gallery/image1-1B9BA9232-DE6D-7503-0D70-B5BD17ABC407.jpg" alt="Vozni park" class="w-full h-60 object-cover rounded-2xl transform group-hover:scale-105 transition duration-700"></div>
+                <div class="bg-white p-3.5 rounded-3xl border shadow-sm group overflow-hidden transform hover:-translate-y-2 transition duration-500 cursor-pointer" onclick="openLightbox(this.querySelector('img').src)"><img src="assets/images/gallery/vozni-park-balog-d-o-o-nasice-31FEEFDB2-DF0A-C640-1BBE-81E1A3D64838.jpg" alt="Vozni park" class="w-full h-60 object-cover rounded-2xl transform group-hover:scale-105 transition duration-700"></div>
+                <div class="bg-white p-3.5 rounded-3xl border shadow-sm group overflow-hidden transform hover:-translate-y-2 transition duration-500 cursor-pointer" onclick="openLightbox(this.querySelector('img').src)"><img src="assets/images/gallery/vozni-park-balog-d-o-o-nasice-2B1E22533-2811-EB5E-40C6-395FD92763E1.jpg" alt="Vozni park" class="w-full h-60 object-cover rounded-2xl transform group-hover:scale-105 transition duration-700"></div>
+                <div class="bg-white p-3.5 rounded-3xl border shadow-sm group overflow-hidden transform hover:-translate-y-2 transition duration-500 cursor-pointer" onclick="openLightbox(this.querySelector('img').src)"><img src="assets/images/gallery/vozni-park-balog-d-o-o-nasice-555BA64F8-8255-55D5-DA7E-A5BB1A8C145A.jpg" alt="Vozni park" class="w-full h-60 object-cover rounded-2xl transform group-hover:scale-105 transition duration-700"></div>
+                <div class="bg-white p-3.5 rounded-3xl border shadow-sm group overflow-hidden transform hover:-translate-y-2 transition duration-500 cursor-pointer" onclick="openLightbox(this.querySelector('img').src)"><img src="assets/images/gallery/skladiste-balog-d-o-o-nasice-37C74D821-5DFF-D8A6-0EE2-745CCF171CE3.jpg" alt="Skladište" class="w-full h-60 object-cover rounded-2xl transform group-hover:scale-105 transition duration-700"></div>
+                <div class="bg-white p-3.5 rounded-3xl border shadow-sm group overflow-hidden transform hover:-translate-y-2 transition duration-500 cursor-pointer" onclick="openLightbox(this.querySelector('img').src)"><img src="assets/images/gallery/skladiste-balog-d-o-o-nasice-2A60DA93D-CDDD-53F7-8DC5-E50F5B69B71E.jpg" alt="Skladište" class="w-full h-60 object-cover rounded-2xl transform group-hover:scale-105 transition duration-700"></div>
+                <div class="bg-white p-3.5 rounded-3xl border shadow-sm group overflow-hidden transform hover:-translate-y-2 transition duration-500 cursor-pointer" onclick="openLightbox(this.querySelector('img').src)"><img src="assets/images/gallery/skladiste-balog-d-o-o-nasice-197AB3A26-29F8-9427-D7F5-865D4796673E.jpg" alt="Skladište" class="w-full h-60 object-cover rounded-2xl transform group-hover:scale-105 transition duration-700"></div>
+                <div class="bg-white p-3.5 rounded-3xl border shadow-sm group overflow-hidden transform hover:-translate-y-2 transition duration-500 cursor-pointer" onclick="openLightbox(this.querySelector('img').src)"><img src="assets/images/gallery/skladiste-balog-d-o-o-nasice-4ED0B854B-EB8D-093B-22A9-EF63421281A8.jpg" alt="Skladište" class="w-full h-60 object-cover rounded-2xl transform group-hover:scale-105 transition duration-700"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden flex items-center justify-center p-4 animate-fadeIn" onclick="closeLightbox()">
+        <button class="absolute top-6 right-6 text-white text-3xl font-bold bg-black/50 hover:bg-black w-12 h-12 rounded-full flex items-center justify-center transition">&times;</button>
+        <img id="lightbox-img" src="" alt="Uvećana slika" class="max-w-full max-h-[85vh] object-contain rounded-2xl shadow-2xl border border-white/10" onclick="event.stopPropagation()">
+    </div>
+
+    <!-- RELACIJE & CLOUD -->
+    <section id="relacije" class="reveal py-24 bg-white border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 space-y-8">
+            <div class="inline-block bg-red-600 text-white py-2.5 px-7 rounded-2xl text-xl font-bold shadow-lg shadow-red-600/20">Relacije</div>
+            <div class="space-y-6 text-justify text-slate-700 leading-relaxed text-base">
+                <p>Naša vozila su svakodnevno po cijeloj Hrvatskoj i Europi te su postala poznata na tržištu transporta robe hladnjačama.</p>
+                <div class="text-center my-6 overflow-hidden rounded-3xl shadow-xl border border-slate-200 group bg-slate-50 p-2">
+                    <img src="assets/images/navigacija.jpg" alt="Navigacija" class="w-full h-auto transform group-hover:scale-105 transition duration-700 rounded-2xl cursor-pointer" onclick="openLightbox(this.src)">
+                </div>
+                <h3 class="font-extrabold text-2xl text-slate-900 pt-2">Nadzor vozila Cloud</h3>
+                <p>Naša vozila se prate 24h na dan uz pomoć modernog nadzora vozila – Cloud. U svakom trenutku možemo vam dati informaciju gdje se vozilo s vašom robom nalazi i vrlo precizno ocijeniti vrijeme dolaska vozila na utovar ili istovar. Također Cloud nadzor vozila nudi razne mogućnosti prikupljana podataka o vozilu i aktivnostima vozača.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ZAPOŠLJAVANJE -->
+    <section id="zaposljavanje" class="reveal py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 space-y-8">
+            <div class="inline-block bg-red-600 text-white py-2.5 px-7 rounded-2xl text-xl font-bold shadow-lg shadow-red-600/20">Zapošljavanje</div>
+            <div class="bg-white p-8 sm:p-12 rounded-3xl border border-slate-200 shadow-xl space-y-6">
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">Na ovoj stranici putem kontakt forme možete podnjeti prijavu za posao u tvrtki Balog d.o.o. Ako ste zainteresirani za rad kod nas molimo da popunite kontakt formu, nakon koje ćemo Vam se javiti u najkraćem mogućem roku.</p>
+                
+                <form onsubmit="alert('Prijava je poslana uspješno!'); return false;" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs font-bold uppercase mb-1.5 text-slate-600">Prezime:*</label>
+                            <input type="text" required class="w-full bg-slate-50 border border-slate-200 rounded-2xl px-4 py-3 text-sm focus:ring-2 focus:ring-red-600 focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase mb-1.5 text-slate-600">Ime:*</label>
+                            <input type="text" required class="w-full bg-slate-50 border border-slate-200 rounded-2xl px-4 py-3 text-sm focus:ring-2 focus:ring-red-600 focus:outline-none transition">
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs font-bold uppercase mb-1.5 text-slate-600">Datum rođenja:*</label>
+                            <input type="date" required class="w-full bg-slate-50 border border-slate-200 rounded-2xl px-4 py-3 text-sm focus:ring-2 focus:ring-red-600 focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase mb-1.5 text-slate-600">Kontakt (tel./e-mail)*</label>
+                            <input type="text" required class="w-full bg-slate-50 border border-slate-200 rounded-2xl px-4 py-3 text-sm focus:ring-2 focus:ring-red-600 focus:outline-none transition">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase mb-1.5 text-slate-600">Ukratko o sebi:*</label>
+                        <textarea rows="4" required class="w-full bg-slate-50 border border-slate-200 rounded-2xl px-4 py-3 text-sm focus:ring-2 focus:ring-red-600 focus:outline-none transition"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase mb-1.5 text-slate-600">Životopis (Datoteka)</label>
+                        <input type="file" class="w-full text-sm file:mr-4 file:py-2.5 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-red-50 file:text-red-700 hover:file:bg-red-100">
+                        <span class="text-xs text-slate-400 mt-1 block">Size limit for each file is 100 MB</span>
+                    </div>
+                    <div class="text-xs text-red-600 font-bold">Potrebno je popuniti sva polja, nepotpune prijave nećemo razmatrati.</div>
+                    <div class="flex space-x-4 pt-2">
+                        <button type="submit" class="bg-emerald-600 text-white font-bold px-8 py-3.5 rounded-2xl text-sm hover:bg-emerald-700 transition shadow-lg shadow-emerald-600/25">Pošalji</button>
+                        <button type="reset" class="bg-red-600 text-white font-bold px-8 py-3.5 rounded-2xl text-sm hover:bg-red-700 transition shadow-lg shadow-red-600/25">Odustani</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAKT & MAPA -->
+    <section id="kontakt" class="reveal py-24 bg-white border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 space-y-12">
+            <div class="text-center">
+                <div class="inline-block bg-red-600 text-white py-2.5 px-7 rounded-2xl text-xl font-bold shadow-lg shadow-red-600/20">Kontakt</div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Left info -->
+                <div class="lg:col-span-4 bg-slate-50 p-8 rounded-3xl border border-slate-200 shadow-sm space-y-6 text-center text-sm flex flex-col justify-center">
+                    <div>
+                        <p class="font-extrabold text-slate-900 uppercase tracking-wider mb-2">INFO</p>
+                        <p class="text-slate-600">Balog d.o.o. za cestovni prijevoz<br>Lovre Matačića 18<br>31500 Našice<br>e-mail: <a href="mailto:info@balog-transport.hr" class="text-red-600 font-semibold hover:underline">info@balog-transport.hr</a></p>
+                    </div>
+                    <hr class="border-slate-200">
+                    <div>
+                        <p class="font-extrabold text-slate-900 uppercase tracking-wider mb-2">DIREKTOR</p>
+                        <p class="text-slate-600">Ivan Balog<br>Tel: +385 31 617 204<br>Fax: +385 31 617 285<br>Mob: +385 91 6060989<br>e-mail: <a href="mailto:ivan@balog-transport.hr" class="text-red-600 font-semibold hover:underline">ivan@balog-transport.hr</a></p>
+                    </div>
+                </div>
+
+                <!-- Right Map -->
+                <div class="lg:col-span-8 bg-slate-50 p-4 rounded-3xl border border-slate-200 shadow-sm">
+                    <div class="h-[450px] w-full rounded-2xl overflow-hidden shadow-inner">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2793.844781452795!2d18.09538107689104!3d45.50623597107386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475c742f518e87bf%3A0x8e8e8e8e8e8e8e8e!2sUlica%20Lovre%20Mata%C4%8Di%C4%87a%2018%2C%2031500%2C%20Na%C5%A1ice%2C%20Hrvatska!5e0!3m2!1shr!2shr!4v1700000000000!5m2!1shr!2shr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ostali kontakti (Komercijala, Financije, Dispo) -->
+            <div class="space-y-8 pt-6">
+                <div class="text-center">
+                    <div class="inline-block bg-slate-100 text-slate-900 py-2.5 px-7 rounded-2xl text-lg font-extrabold shadow-xs">Ostali kontakti</div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Komercijala & Financije -->
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200 shadow-sm space-y-8 text-center text-sm">
+                        <div>
+                            <p class="font-extrabold text-slate-900 uppercase tracking-wider mb-4">KOMERCIJALA</p>
+                            <p class="mb-5 text-slate-700"><strong>Mario Kovačević ( INO )</strong><br>Tel: +385 31 617 204<br>Fax: +385 31 617 285<br>Mob: +385 99 617 2876<br>e-mail: <a href="mailto:mario@balog-transport.hr" class="text-red-600 font-semibold hover:underline">mario@balog-transport.hr</a></p>
+                            <p class="text-slate-700"><strong>Predrag Kapelac ( HR )</strong><br>Tel: +385 31 617 204<br>Fax: +385 31 617 285<br>Mob: +385 91 617 2855<br>E-mail: <a href="mailto:pero@balog-transport.hr" class="text-red-600 font-semibold hover:underline">pero@balog-transport.hr</a></p>
+                        </div>
+                        <hr class="border-slate-200">
+                        <div>
+                            <p class="font-extrabold text-slate-900 uppercase tracking-wider mb-4">FINANCIJE I RAČUNOVODSTVO</p>
+                            <p class="mb-5 text-slate-700"><strong>Željka Golub</strong><br>Tel: +385 31 617 072<br>Fax: +385 31 611 441<br>Mob: +385 99 612 24 24<br>e-mail: <a href="mailto:zeljka@balog-transport.hr" class="text-red-600 font-semibold hover:underline">zeljka@balog-transport.hr</a></p>
+                            <p class="text-slate-700"><strong>Anita Buljan</strong><br>Tel: +385 31 617 072<br>Fax: +385 31 611 441<br>e-mail: <a href="mailto:anita@balog-transport.hr" class="text-red-600 font-semibold hover:underline">anita@balog-transport.hr</a></p>
+                        </div>
+                    </div>
+
+                    <!-- DISPO -->
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200 shadow-sm space-y-8 text-center text-sm flex flex-col justify-center">
+                        <div>
+                            <p class="font-extrabold text-slate-900 uppercase tracking-wider mb-4">DISPO</p>
+                            <p class="mb-6 text-slate-700"><strong>Ivan Balog ( INO )</strong><br>Tel: +385 31 617 204<br>Fax: +385 31 617 285<br>Mob: +385 99 617 2861<br>e-mail: <a href="mailto:ivanb@balog-transport.hr" class="text-red-600 font-semibold hover:underline">ivanb@balog-transport.hr</a></p>
+                            <p class="text-slate-700"><strong>Oliver Oross ( HR )</strong><br>Tel: +385 31 617 204<br>Fax: +385 31 617 285<br>Mob: +385 91 617 2857<br>E-mail: <a href="mailto:oliver@balog-transport.hr" class="text-red-600 font-semibold hover:underline">oliver@balog-transport.hr</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER BOTTOM -->
+    <section class="bg-[#ad0505] text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-3 text-sm">
+                <p class="font-extrabold text-lg">BALOG d.o.o.</p>
+                <p class="text-red-100">Adresa:<br>Lovre Matačića 18, 31500 Našice</p>
+                <p class="text-red-100">Telefon:<br>+385(0)31 617-204</p>
+                <p class="text-red-100">E-mail:<br>info@balog-transport.hr</p>
+            </div>
+            <div class="space-y-3 text-sm md:text-right">
+                <p class="font-extrabold text-lg">Usluge</p>
+                <ul class="space-y-1 text-red-100">
+                    <li>Usluga međunarodnog prijevoza tereta</li>
+                    <li>Usluga prijevoza hlađenog tereta</li>
+                    <li>Usluga Skladištenja i distribucije</li>
+                </ul>
+                <div class="flex justify-start md:justify-end items-center space-x-3 pt-4">
+                    <img src="assets/images/ISO9001_mali.png" alt="ISO" class="h-10 bg-white p-1.5 rounded-xl shadow">
+                    <img src="assets/images/HACCAP_mali.png" alt="HACCP" class="h-10 bg-white p-1.5 rounded-xl shadow">
+                    <img src="assets/images/ATP_Certifikat_mali.png" alt="ATP" class="h-10 bg-white p-1.5 rounded-xl shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#800a0a] text-white py-6 text-center text-xs">
+        <div class="max-w-7xl mx-auto px-4">
+            <span class="sp-copyright font-medium">© 2017 BALOG d.o.o. All Rights Reserved. Redizajnirano Perla</span>
+        </div>
+    </footer>
+
+    <!-- Scripts for Mobile Menu, Scroll Animation & Lightbox Zoom -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Scroll reveal animation observer
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Lightbox Functions
+        function openLightbox(src) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            lightboxImg.src = src;
+            lightbox.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close on ESC key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>
